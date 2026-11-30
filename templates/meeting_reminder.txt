@@ -1,0 +1,12 @@
+Subject: Meeting Reminder - Upcoming Meeting
+
+Hello {name},
+
+This is a reminder about your upcoming meeting.
+
+Please review the required information and be available on time.
+
+Department: {department}
+
+Regards,
+Meeting Coordination Team
