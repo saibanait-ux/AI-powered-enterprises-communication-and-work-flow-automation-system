@@ -1,0 +1,12 @@
+Subject: Interview Reminder - Important Notification
+
+Hello {name},
+
+This is a friendly reminder regarding your upcoming interview.
+
+Please make sure you are prepared and available at the scheduled time.
+
+Department: {department}
+
+Thank you,
+HR Team
