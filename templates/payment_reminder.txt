@@ -1,0 +1,12 @@
+Subject: Payment Reminder - Action Required
+
+Hello {name},
+
+This is a friendly reminder regarding your pending payment.
+
+Please review the payment details and complete the required action.
+
+Department: {department}
+
+Regards,
+Accounts Department
