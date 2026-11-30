@@ -1,6 +1,7 @@
 📧 Email Automation & Reminder System
 
 
+
 A Python-based email automation and reminder management system that processes contact data, schedules reminders, generates personalized emails, supports safe dry-run simulation, and creates automated CSV reports.
 
 📌 Project Overview
