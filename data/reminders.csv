@@ -1,0 +1,6 @@
+reminder_id,contact_id,template_file,scheduled_at,status
+R001,1,interview_reminder.txt,2026-01-01 10:00,pending
+R002,2,meeting_reminder.txt,2026-01-01 11:00,pending
+R003,3,payment_reminder.txt,2026-01-01 12:00,pending
+R004,4,meeting_reminder.txt,2026-01-02 10:00,pending
+R005,5,interview_reminder.txt,2026-01-02 11:00,pending
